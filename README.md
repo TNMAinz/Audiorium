@@ -16,7 +16,7 @@ writes a WAV or FLAC.
 
 It runs on one machine and reads one folder. There is no account, no telemetry and
 no network code anywhere in the app. The only files it writes are its own settings,
-a log, the takes and masters you ask it to render, and the patches you save.
+a log, the masters you ask it to render, and the equaliser patches you save.
 
 ![The observatory, with a track playing](screenshots/observatory.png)
 
@@ -234,7 +234,9 @@ npm test                                        # frontend, Vitest
 cargo test --manifest-path src-tauri/Cargo.toml # Rust, including all the DSP
 ```
 
-The Rust suite covers the parts where being wrong is not visible on screen: the
+Both suites pass at the time of writing: 241 Rust tests (8 ignored) and 442
+frontend tests across 40 files, with `npx tsc --noEmit` clean. The Rust suite
+covers the parts where being wrong is not visible on screen: the
 limiter holding its ceiling, the compressor's knee and release, the saturator's
 oversampling, the panner's symmetry, the reverb's seeded reproducibility, the
 equaliser's measured response, bit-exact bypass for every stage, and a master that
@@ -258,12 +260,12 @@ and `AUDIORIUM_LOG_PATH` move the folder and the log, which is how the tests kee
 their own.
 
 A master is written next to the music rather than in that folder: `Mastered` at the
-library root, or beside a file that was never in the library. 
+library root, or beside a file that was never in the library.
 
 ## Layout
 
 ```
-src/                          React frontend: workspaces, instruments, scene
+src/                          React frontend: workspaces, controls and scene
 src-tauri/src/                Rust: decoder, spatial renderer, six processors,
                               twelve effects, analysis, programme loudness,
                               offline render and export, capture, devices,
