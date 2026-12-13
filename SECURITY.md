@@ -24,7 +24,7 @@ Audiorium opens local files and writes local files. It has no network code, no
 accounts and no telemetry, so the surface is what a file or a device name can reach:
 
 - **Decoding and importing.** A malformed MP3, FLAC, WAV, ALAC, AAC, Ogg Vorbis or
-  AIFF file — or an imported wavetable, Scala tuning file or equaliser patch — that
+  AIFF file, or an equaliser patch, that
   causes a crash, a read or write outside the file's own buffers, or unbounded
   memory use.
 - **Text taken from files.** Tags, cover art, track titles, patch names and device

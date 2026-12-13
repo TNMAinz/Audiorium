@@ -394,13 +394,11 @@ button svg { flex-shrink: 0; }
 .globe-now-toggle::before { content: ''; position: absolute; inset: -5px -8px; border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 50%; transform: rotate(-22deg); transition: transform 320ms var(--ease), border-color 220ms var(--ease); }
 .globe-now-toggle::after { content: ''; position: absolute; top: -6px; right: 2px; width: 5px; height: 5px; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #f4fcff, #86bdff 58%, #1a2a55); box-shadow: 0 0 9px 1px #86c8ffd9; }
 .globe-now-toggle:hover { color: #fff; box-shadow: 0 0 24px -3px color-mix(in srgb, var(--accent-2) 100%, transparent), 0 0 46px -12px color-mix(in srgb, var(--accent) 100%, transparent), inset 0 1px 0 #ffffff52; }
-.globe-now-toggle:hover::before { transform: rotate(-10deg); border-color: color-mix(in srgb, var(--accent) 78%, transparent); }
-@media (max-width: 1180px) {
+.globe-now-toggle:hover::before { transform: rotate(-10deg); border-color: color-mix(in srgb, var(--accent) 78%, transparent); }@media (max-width: 1180px){
   .globe-now { --art-w: 70px; --art-h: 80px; --art-overhang: 8px; }
   .globe-now-copy { padding-left: 18px; }
   .globe-now-copy strong { font-size: 16px; }
-}
-@media (max-width: 900px) {
+}@media (max-width: 900px){
   .globe-now { --art-w: 62px; --art-h: 62px; --art-overhang: 0px; padding-right: 10px; }
   .globe-now-shell { top: 30px; width: min(440px, calc(100% - 56px)); }
   .globe-now-copy { padding-left: 16px; }
@@ -456,15 +454,12 @@ button svg { flex-shrink: 0; }
 .globe-play:hover:not(:disabled)::before { transform: rotate(-12deg); border-color: color-mix(in srgb, var(--accent) 78%, transparent); }
 .globe-play:focus-visible { outline-offset: 5px; }
 /* The dark behind the card is the close control. */
-.globe-card-scrim { position: absolute; inset: 0; z-index: 975; background: radial-gradient(ellipse at 50% 46%, #04060c4d, #020409c4 82%); cursor: default; animation: scrim-in 240ms var(--ease); }
-@keyframes scrim-in { from { opacity: 0; } to { opacity: 1; } }
+.globe-card-scrim { position: absolute; inset: 0; z-index: 975; background: radial-gradient(ellipse at 50% 46%, #04060c4d, #020409c4 82%); cursor: default; animation: scrim-in 240ms var(--ease); }@keyframes scrim-in{ from { opacity: 0; } to { opacity: 1; } }
 .globe-empty { position: absolute; z-index: 950; left: 50%; top: 42%; transform: translate(-50%, -50%); width: min(300px, calc(100% - 40px)); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; background: #08121ad9; border: 1px solid #6ab5dd30; border-radius: 4px; cursor: default; }
 .globe-empty > svg { color: #78bbdc; }
 .globe-empty strong { color: #e0eef6; font-size: 16px; font-weight: 400; }
 .globe-empty p { margin: 0; color: #93aabd; font-size: 12px; line-height: 1.65; }
-.globe-error { position: absolute; left: 50%; bottom: calc(var(--player) + 232px); transform: translateX(-50%); z-index: 970; max-width: 400px; padding: 7px 12px; background: #1b1019; border: 1px solid #ff9fa433; color: #ffb4bf; font-size: 11px; }
-@media (max-width: 700px) { .globe-card { width: min(300px, 86%); } .globe-empty { left: calc(50% + 28px); width: calc(100% - 100px); } }
-@media (max-height: 720px) { .globe-card { width: min(262px, 70%); } .globe-card-print { aspect-ratio: 1 / 0.86; } .globe-card-body h3 { font-size: 18px; } }
+.globe-error { position: absolute; left: 50%; bottom: calc(var(--player) + 232px); transform: translateX(-50%); z-index: 970; max-width: 400px; padding: 7px 12px; background: #1b1019; border: 1px solid #ff9fa433; color: #ffb4bf; font-size: 11px; }@media (max-width: 700px){ .globe-card { width: min(300px, 86%); } .globe-empty { left: calc(50% + 28px); width: calc(100% - 100px); } }@media (max-height: 720px){ .globe-card { width: min(262px, 70%); } .globe-card-print { aspect-ratio: 1 / 0.86; } .globe-card-body h3 { font-size: 18px; } }
 
 /* ---------- main stage ---------- */
 .main-content { grid-area: main; min-width: 0; min-height: 0; display: flex; flex-direction: column; pointer-events: none; }
@@ -735,8 +730,7 @@ select:disabled { opacity: .55; }
 /* A card heading is one line too, so a longer mode or folder name cannot deepen the card. The
    heading keeps its text; the reading beside it gives way, and goes entirely on a phone-width card. */
 .page-card .panel-heading h2 { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.page-card .panel-heading .panel-meta { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-@media (max-width: 470px) {
+.page-card .panel-heading .panel-meta { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }@media (max-width: 470px){
   .page-card .panel-heading .panel-meta { display: none; }
 }
 .page-card > .panel-note { flex: none; }
@@ -796,8 +790,7 @@ select:disabled { opacity: .55; }
 .field-grid > .page-stack { align-self: stretch; }
 /* The two-column field needs height for the plot and the readings beside it. In a short
    window the page becomes one column and scrolls under its rail, as it does on a narrow
-   one, instead of squeezing the routing reference to two rows and clipping the summary. */
-@media (min-width: 1231px) and (max-height: 760px) {
+   one, instead of squeezing the routing reference to two rows and clipping the summary. */@media (min-width: 1231px) and (max-height: 760px){
   .field-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-rows: min-content; flex: 0 0 auto; }
   .field-grid > .page-stack { align-self: stretch; }
   .mode-card { flex: 0 0 auto; }
@@ -808,8 +801,7 @@ select:disabled { opacity: .55; }
 .chain-stage strong { max-width: 100%; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: var(--fs-sm); line-height: 1.3; font-weight: 500; color: #e6eefc; }
 .chain-stage span { font-size: var(--fs-micro); letter-spacing: .01em; color: #8494b4; }
 .chain b { color: #6a789c; font-weight: 300; }
-/* A narrow player keeps the title readable: two lines instead of a cut word. */
-@media (max-width: 560px) {
+/* A narrow player keeps the title readable: two lines instead of a cut word. */@media (max-width: 560px){
   .track-text span { display: none; }
   .track-text strong {
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
@@ -818,8 +810,7 @@ select:disabled { opacity: .55; }
 }
 /* The path follows its own width, not the window's: once five stages cannot hold their
    labels side by side, the diagram becomes a column of stages. */
-.chain-grid > .wide-card { container-type: inline-size; }
-@container (max-width: 520px) {
+.chain-grid > .wide-card { container-type: inline-size; }@container (max-width: 520px){
   /* A narrow card reads the path as a route list: one row per stage, no arrows. */
   .chain { flex: 0 0 auto; flex-direction: column; align-items: stretch; gap: 0; margin: 4px 0 2px; overflow: visible; }
   .chain b { display: none; }
@@ -935,8 +926,7 @@ select:disabled { opacity: .55; }
 .track-play { display: grid; place-items: center; width: 13px; flex: none; color: #8fb9ed; opacity: .65; }
 .track-row.current .track-play { opacity: 1; color: #cfe4ff; }
 .track-row:nth-child(odd) { background: rgba(255, 255, 255, .017); }
-.guard-list { display: grid; gap: 5px; margin: 8px 0 0; padding-left: 14px; font-size: var(--fs-micro); line-height: 1.5; color: #97a7c4; }
-@media (max-width: 1230px) {
+.guard-list { display: grid; gap: 5px; margin: 8px 0 0; padding-left: 14px; font-size: var(--fs-micro); line-height: 1.5; color: #97a7c4; }@media (max-width: 1230px){
   /* One column of page: the grid grows to its content and the page scrolls under its own rail. */
   .field-grid, .chain-grid, .devices-grid, .library-grid, .analysis-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-rows: min-content; flex: 0 0 auto; }
   .analysis-grid > .wide-card:first-child, .analysis-grid > .page-stack, .analysis-grid > .wide-card:last-child { grid-column: 1; grid-row: auto; }
@@ -949,15 +939,11 @@ select:disabled { opacity: .55; }
   .track-head span:nth-child(3), .track-row span:nth-child(3), .track-head span:nth-child(6), .track-row span:nth-child(6) { display: none; }
 }
 .scene-fallback { display: flex; height: 100%; align-items: center; justify-content: center; flex-direction: column; gap: 14px; color: #b9c7db; font-size: var(--fs-title); }
-.scene-fallback span { font-size: var(--fs-sm); }
-
-@media (hover: hover) and (pointer: fine) {
+.scene-fallback span { font-size: var(--fs-sm); }@media (hover: hover) and (pointer: fine){
   .nav-item:hover { color: #eef3ff; background-color: rgba(255, 255, 255, .05); }
   .nav-item:hover svg { color: #cfdcf7; }
   .icon-button:hover, .theme-option:hover, .audio-controls-shortcut:hover, .transport-button:hover:not(:disabled) { background-color: rgb(var(--wash-rgb) / .12); color: #f2f6ff; }
-}
-
-@media (max-width: 1230px) {
+}@media (max-width: 1230px){
   .app { --rail: 224px; --rail-top: 32px; grid-template-columns: var(--rail) minmax(0, 1fr) var(--rail); }
   .brand { gap: 9px; padding: 0 16px; }
   .brand strong { letter-spacing: .01em; }
@@ -973,11 +959,9 @@ select:disabled { opacity: .55; }
 }
 /* At the 208 px rail "Frequency landscape" needs 135 px and its status 53, which is 7 px more
    than the panel has. The heading stays whole and the status goes; the flat graph and the
-   FFT note still say the instrument has no input. */
-@media (min-width: 981px) and (max-width: 1230px) {
+   FFT note still say the instrument has no input. */@media (min-width: 981px) and (max-width: 1230px){
   .spectrum-panel .panel-meta { display: none; }
-}
-@media (max-width: 980px) {
+}@media (max-width: 980px){
   .app { --rail: 236px; grid-template-columns: 64px minmax(0, 1fr) var(--rail); }
   .sidebar { padding: 26px 0 0; align-items: center; }
   .brand { padding: 0; margin-bottom: 26px; }
@@ -992,8 +976,7 @@ select:disabled { opacity: .55; }
   .player-progress .time:last-child { min-width: 0; }
 }
 /* Below the window's own 760 minimum the rail becomes an overlay; at 760 itself it stays docked,
-   so the workspace is never covered while the app is at a size the user can actually reach. */
-@media (max-width: 700px) {
+   so the workspace is never covered while the app is at a size the user can actually reach. */@media (max-width: 700px){
   .app {
     grid-template:
       'sidebar main' minmax(0, 1fr)
@@ -1013,8 +996,7 @@ select:disabled { opacity: .55; }
   .transport-button.primary { width: 30px; height: 30px; }
   .player { padding: 10px 12px; }
   .preview-chrome-label { padding-right: 8px; }
-}
-@media (max-height: 800px) {
+}@media (max-height: 800px){
   .instrument-stack { grid-template-rows: minmax(92px, 1.2fr) minmax(88px, 1.18fr) minmax(62px, .8fr) minmax(104px, 1.02fr) minmax(110px, 1.02fr); gap: 6px; }
   .instrument-stack > section.glass-panel { padding: 8px 16px; }
   .spatial-body { gap: 8px; }
@@ -1023,8 +1005,7 @@ select:disabled { opacity: .55; }
   .peak-meter { gap: 4px; margin-top: 2px; }
   .spectrum { margin-top: 3px; }
 
-}
-@media (max-width: 470px) {
+}@media (max-width: 470px){
   .track .mini-artwork { width: 40px; height: 40px; }
   .track { gap: 9px; }
   .track strong { max-width: 168px; }
@@ -1038,17 +1019,13 @@ select:disabled { opacity: .55; }
   .instrument-stack > section.glass-panel { padding-left: 16px; padding-right: 16px; }
   .instrument-tag { padding: 3px 5px; }
 }
-/* short desktop windows: keep the left rail filled instead of emptying it */
-@media (min-width: 981px) and (max-height: 800px) {
+/* short desktop windows: keep the left rail filled instead of emptying it */@media (min-width: 981px) and (max-height: 800px){
   .brand { margin-bottom: 16px; }
   .nav-group { margin-bottom: 12px; }
   .sidebar .nav-item { height: 34px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
+}@media (prefers-reduced-motion: reduce){
   *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; scroll-behavior: auto !important; }
 }
-
 
 /* ---------- processors page ---------- */
 /* The rack is a signal path, not a card deck: six numbered stages in the order
@@ -1123,16 +1100,14 @@ select:disabled { opacity: .55; }
 /* The unprocessed signal is the reference: the curve bends away from it as the drive
    goes up, so the dotted line is what the stage would sound like if it did nothing. */
 .saturator-reference { fill: none; stroke: rgb(var(--rim-rgb) / .3); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
-.saturator-line { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-@media (min-width: 1200px) {
+.saturator-line { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; }@media (min-width: 1200px){
   .stage-controls.compressor .stage-knobs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 .stage-readout .gr-meter { flex: 1 1 190px; min-width: 160px; }
 /* The equaliser's bands live on their own page; this strip is its place in the path,
    the figures it is holding and one way through to the editor. */
 .stage-controls.eq-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.stage-controls.eq-summary .stage-readout { flex: 1; }
-@media (min-width: 1200px) {
+.stage-controls.eq-summary .stage-readout { flex: 1; }@media (min-width: 1200px){
   .stage-controls.limiter { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* The two dials carry the longest label pair on the page, so their columns keep a
@@ -1165,7 +1140,6 @@ select:disabled { opacity: .55; }
 .rack-label { font-size: var(--fs-micro); color: var(--dim); white-space: nowrap; }
 .stage-controls.room .routing-option { padding: 4px 6px; }
 .stage-controls.room .routing-option svg { width: 46px; height: 25px; }
-
 
 /* The figures sit in a recessed plate of their own: it reads as the engine's
    display, and the taps sit at its right end where the panner's strip belongs. */
@@ -1259,8 +1233,7 @@ select:disabled { opacity: .55; }
 .tap-times { display: block; margin-top: 1px; font-size: var(--fs-micro); color: #cfdcf2; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tap-strip.idle .tap-stem, .tap-strip.idle .tap-head { opacity: .26; }
 .tap-strip .panel-note { margin: 2px 0 0; font-size: var(--fs-micro); }
-/* Short windows drop the explanatory lines before a panel can clip. */
-@media (max-height: 700px) {
+/* Short windows drop the explanatory lines before a panel can clip. */@media (max-height: 700px){
   .spatial-panel .panel-note, .spectrum-panel .panel-note, .spectrum-panel .spectrum-axis { display: none; }
   /* Short windows keep the routing icons and the room name; the values live in the rack. */
   .routing-panel .route-status, .reverb-panel .room-state { display: none; }
@@ -1281,23 +1254,19 @@ select:disabled { opacity: .55; }
 .rack-footer { display: flex; align-items: center; gap: 10px; padding-top: 8px; border-top: 1px solid var(--hairline-soft); font-size: var(--fs-micro); color: var(--muted); }
 .rack-footer-note { margin-left: auto; color: var(--dim); }
 /* A narrow window keeps the figures and drops the sentence under the meters rather
-   than wrapping it under the report. */
-@media (max-width: 980px) {
+   than wrapping it under the report. */@media (max-width: 980px){
   .rack-footer-note { display: none; }
-}
-@media (max-width: 560px) {
+}@media (max-width: 560px){
   .bridge-meters { grid-template-columns: minmax(0, 1fr); }
   .stage-name { flex-wrap: wrap; gap: 1px 9px; }
 }
 /* A short window trims the rack before it ever scrolls: the pad is the only part
-   that can give, and the stages lose their slack, not their controls. */
-@media (max-height: 800px) {
+   that can give, and the stages lose their slack, not their controls. */@media (max-height: 800px){
   .rack-stages { gap: 8px; }
   .stage, .meter-bridge { padding: 11px 13px; gap: 8px; }
   .stage-controls.panner { grid-template-columns: 150px minmax(0, 1fr); }
 }
-/* A phone-width rack cannot hold the pad beside four knobs; the pad takes its own row. */
-@media (max-width: 520px) {
+/* A phone-width rack cannot hold the pad beside four knobs; the pad takes its own row. */@media (max-width: 520px){
   .stage-controls.panner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "pad" "knobs" "footer"; }
   .stage-controls.limiter { grid-template-columns: minmax(0, 1fr); }
   .panner-footer { flex-wrap: wrap; }
@@ -1311,8 +1280,7 @@ select:disabled { opacity: .55; }
 
 /* A rack narrower than 560 px stacks what cannot share a row, so no strip is cut and no
    control is pushed outside the window; the same shapes as the 520 px window rule, which
-   could not fire inside a wide window with narrow rails. */
-@container (max-width: 560px) {
+   could not fire inside a wide window with narrow rails. */@container (max-width: 560px){
   .stage-controls.panner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "pad" "knobs" "footer"; }
   .stage-controls.panner .stage-knobs { grid-template-columns: repeat(2, minmax(76px, 1fr)); }
   .panner-footer { flex-wrap: wrap; }
@@ -1332,8 +1300,7 @@ select:disabled { opacity: .55; }
 
 /* A rack this narrow cannot hold a stage's name beside its three buttons, or five
    words in one bank: the plate line takes two rows and the bank wraps its options,
-   so nothing is squeezed to a sliver or pushed out of the window. */
-@container (max-width: 440px) {
+   so nothing is squeezed to a sliver or pushed out of the window. */@container (max-width: 440px){
   .stage-head { flex-wrap: wrap; row-gap: 6px; }
   .stage-name { flex: 1 1 auto; min-width: min-content; }
   .segmented { flex-wrap: wrap; }
@@ -1481,13 +1448,11 @@ select:disabled { opacity: .55; }
    height, the controls keep it. */
 /* The source line above the plot costs one row, so the short-window trim takes it
    back from the plot's minimum rather than from the page: 1280x720 still fits with
-   no page scroll. */
-@media (max-height: 800px) {
+   no page scroll. */@media (max-height: 800px){
   .eq-plot { min-height: 140px; }
   .eq-canvas { min-height: 120px; }
   .eq-bands { max-height: 168px; }
-}
-@media (max-width: 700px) {
+}@media (max-width: 700px){
   .eq-group-label { width: 100%; }
   /* The patch row keeps its controls; the sentence about them is what goes. */
   .eq-patch .eq-group-label { width: auto; }
@@ -1505,8 +1470,7 @@ select:disabled { opacity: .55; }
 .equaliser-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(min-content, 1fr); }
 .equaliser-grid > .eq-card { min-height: 0; }
 .eq-group .segmented { flex-wrap: wrap; max-width: 100%; }
-/* At phone width the lamp says it on its own, so the heading keeps its word. */
-@media (max-width: 430px) {
+/* At phone width the lamp says it on its own, so the heading keeps its word. */@media (max-width: 430px){
   .eq-power-label { display: none; }
   .eq-power { padding: 5px 6px; }
   .eq-patch-select { width: 132px; }
@@ -1575,8 +1539,7 @@ select:disabled { opacity: .55; }
 .master-measurements thead th { font-size: var(--fs-micro); font-weight: 400; letter-spacing: .05em; color: #7d8ba2; }
 .master-measurements th:first-child { width: 44%; padding-right: 10px; text-align: left; font-size: var(--fs-sm); font-weight: 400; color: #8b99b8; }
 .master-measurements tbody td { width: 28%; font-size: var(--fs-micro); color: #dbe6f8; font-variant-numeric: tabular-nums; }
-.master-measurements tbody tr:last-child th, .master-measurements tbody tr:last-child td { border-bottom: 0; }
-@media (max-width: 1000px) {
+.master-measurements tbody tr:last-child th, .master-measurements tbody tr:last-child td { border-bottom: 0; }@media (max-width: 1000px){
   /* Two cards side by side no longer have the width to hold a switch and its
      reading, so the page becomes one column and scrolls under its rail. */
   .master-grid {
@@ -1592,14 +1555,12 @@ select:disabled { opacity: .55; }
   .master-file-card .file-scan { min-height: 220px; }
 }
 /* A narrower column trims the table's own air before anything has to give: the
-   six figures still fit beside the target and its verdict. */
-@media (max-width: 1100px) {
+   six figures still fit beside the target and its verdict. */@media (max-width: 1100px){
   .master-measurements th, .master-measurements td { padding: 2px 0; }
 }
 /* At a narrow two-column width each card is about 230 px: the progress line drops
    the file name the heading already implies, so the export column still holds a
-   finished album without scrolling. */
-@media (min-width: 1001px) and (max-width: 1150px) {
+   finished album without scrolling. */@media (min-width: 1001px) and (max-width: 1150px){
   .master-progress-line span:last-child { display: none; }
   /* The comparison still runs; its gain is the switch's title at this width where
      it would otherwise take a row of its own. */
@@ -1617,15 +1578,13 @@ select:disabled { opacity: .55; }
   .master-trim-target { display: none; }
 }
 /* A short window trims the frame before it trims a reading: the same cards, less
-   air between the rows. */
-@media (max-height: 780px) {
+   air between the rows. */@media (max-height: 780px){
   .master-grid > .page-card { padding: 12px; }
   .master-actions { margin-top: 6px; gap: 6px; }
   .master-spec { margin-top: 6px; }
   .master-measurements { margin-top: 4px; }
   .master-measurements th, .master-measurements td { padding: 2px 0; }
-}
-@media (max-width: 520px) {
+}@media (max-width: 520px){
   .master-measurements th:first-child { width: 40%; }
   .master-actions .segmented { width: 100%; }
   .master-actions .segmented button { flex: 1; }
@@ -1705,468 +1664,6 @@ select:disabled { opacity: .55; }
 .file-scan-wave-fill { fill: rgb(var(--lit-rgb) / .28); stroke: var(--accent); stroke-width: 1; }
 .file-scan-loudness-line { fill: none; stroke: #f0bc92; stroke-width: 1.4; }
 .file-scan-spectrum > canvas { image-rendering: pixelated; border-radius: 3px; }
-
-/* ---------- the instrument ---------- */
-/* One faceplate: the voice field across the top, the rack under it, the keyboard on
-   the floor. A panel that needs more room than a faceplate has opens in a dialog, so
-   nothing is squeezed until it overlaps the thing beside it. */
-.synth-page { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
-.synth-display { flex: 1; min-height: 0; gap: 6px; }
-.synth-tabs { flex: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
-.synth-tab {
-  display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0;
-  padding: 6px 9px; border-radius: var(--radius); border: 1px solid var(--line);
-  background: var(--inset); color: #cfdcee; text-align: left;
-}
-.synth-tab span { font-size: var(--fs-sm); }
-.synth-tab em {
-  max-width: 100%; font-style: normal; font-family: var(--font-mono); font-size: 10px;
-  letter-spacing: .02em; color: #7f8da3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.synth-tab:hover { border-color: rgb(var(--lit-rgb) / .35); color: #eef5ff; }
-.synth-tab:hover em { color: #a9bdd6; }
-
-/* The display: the engine's own trace while it runs, the patch's own voice while it
-   does not. Both are drawn on the same axis, so the two states are comparable. */
-.synth-screen { position: relative; flex: 1; min-height: 96px; min-width: 0; display: flex; }
-.synth-scope {
-  position: relative; flex: 1; min-height: 0; min-width: 0; border-radius: var(--radius);
-  border: 1px solid var(--line); overflow: hidden;
-  background:
-    radial-gradient(120% 90% at 50% 0%, rgba(120, 185, 212, .07), transparent 72%),
-    var(--inset);
-}
-.synth-scope svg { display: block; width: 100%; height: 100%; }
-.synth-scope-grid line { stroke: rgb(var(--rim-rgb) / .08); stroke-width: 1; vector-effect: non-scaling-stroke; }
-/* The voice is the output, so it is the colour the display is built from; the two
-   oscillators are drawn as thin traces over it, the way a scope shows the sum. */
-.synth-scope-body {
-  fill: rgb(var(--accent-rgb) / .16); stroke: rgb(var(--accent-rgb) / .5);
-  stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke;
-}
-/* A live trace is brighter than a preview: it is the engine speaking, not the patch. */
-.synth-scope-body.live {
-  fill: rgb(var(--accent-rgb) / .34); stroke: rgb(var(--accent-rgb) / .9);
-  filter: drop-shadow(0 0 6px rgb(var(--accent-rgb) / .35));
-}
-.synth-scope-osc { fill: none; stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.synth-scope-osc.one { stroke: rgba(207, 230, 255, .55); }
-.synth-scope-osc.two { stroke: rgb(var(--accent-2-rgb) / .5); }
-.synth-screen-tags {
-  position: absolute; inset: 7px 9px auto 9px; display: flex; align-items: center; gap: 10px;
-  pointer-events: none; font-size: 10px; letter-spacing: .05em; text-transform: uppercase; color: #8e9cb1;
-}
-.synth-screen-tags span {
-  display: inline-flex; align-items: center; gap: 5px; padding: 1px 5px;
-  border-radius: 2px; background: rgba(6, 10, 16, .6);
-}
-.synth-screen-tags .swatch { width: 10px; height: 2px; border-radius: 1px; background: #cfe6ff; }
-.synth-screen-tags .swatch.two { background: var(--accent-2); }
-.synth-screen-tags .swatch.body { background: var(--accent); }
-.synth-screen-peak { margin-left: auto; color: #c3d1e5; letter-spacing: .02em; }
-.synth-macros {
-  flex: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px;
-  padding-top: 8px; border-top: 1px solid var(--line-soft);
-}
-.synth-macros .knob { width: 100%; }
-
-/* A short window gives the display its room back before a control can leave the
-   card: the readouts under the faceplate knobs go, the screen keeps a usable floor,
-   and below a small laptop's height the page scrolls instead of squeezing the
-   instrument into a strip. */
-@media (max-height: 820px) {
-  .synth-screen { min-height: 56px; }
-  .synth-macros .knob-readout { display: none; }
-}
-@media (max-height: 780px) {
-  .synth-page { min-height: 620px; }
-}
-@media (max-height: 680px) {
-  .synth-page { min-height: 760px; }
-}
-
-/* The rack's place on this page: six stages, in the order the voices pass through
-   them, each one a way through to the controls that own it. */
-.synth-fx { flex: none; }
-.synth-fx-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
-.synth-fx-chip {
-  display: flex; align-items: center; gap: 7px; min-width: 0; padding: 7px 9px;
-  border-radius: var(--radius); border: 1px solid var(--line); background: var(--inset); color: #aab6c6;
-}
-.synth-fx-chip.on {
-  color: #e9f3ff; border-color: rgb(var(--accent-rgb) / .4);
-  background: rgb(var(--accent-rgb) / .07); box-shadow: inset 2px 0 0 var(--accent);
-}
-.synth-fx-index { font-size: 9px; color: #6c7889; }
-/* The lamp is the state, the way a rack's own lamps are: no word has to fit beside
-   the name to say whether a stage is in the path. */
-.synth-fx-lamp { flex: none; width: 6px; height: 6px; border-radius: 50%; background: #333c49; }
-.synth-fx-chip.on .synth-fx-lamp { background: #7ef0c0; box-shadow: 0 0 6px rgba(126, 240, 192, .7); }
-.synth-fx-name { min-width: 0; font-size: var(--fs-sm); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.synth-fx > .panel-note { margin-top: 8px; }
-
-/* The patch in the header: the name, and the way into the book. */
-.synth-patch-chip {
-  display: inline-flex; align-items: center; gap: 7px; max-width: 240px; padding: 6px 10px;
-  border-radius: var(--radius); border: 1px solid var(--line); background: var(--inset);
-  color: #dfe8f5; font-size: var(--fs-sm);
-}
-.synth-patch-chip span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.synth-patch-chip svg { flex: none; color: #7f8da3; }
-.synth-patch-chip:hover { border-color: rgb(var(--lit-rgb) / .35); }
-
-/* ---------- the panels, over the page ---------- */
-.synth-dialog {
-  width: min(880px, 92vw); max-height: min(86vh, 720px); padding: 0; color: var(--text);
-  border: 1px solid var(--panel-line); border-radius: 5px; background: var(--panel);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, .6); overflow: hidden;
-}
-.synth-dialog:not([open]) { display: none; }
-.synth-dialog[open] { display: flex; flex-direction: column; }
-.synth-dialog::backdrop { background: rgba(3, 5, 10, .62); backdrop-filter: blur(2px); }
-.synth-dialog-head {
-  flex: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
-  padding: 14px 16px 12px; border-bottom: 1px solid var(--line);
-}
-.synth-dialog-title { min-width: 0; }
-.synth-dialog-title h2 { margin: 0; font-size: var(--fs-title); font-weight: 500; color: #eef3fa; }
-.synth-dialog-meta {
-  margin: 4px 0 0; font-size: 10px; letter-spacing: .03em; color: #8390a4;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.synth-dialog-body { flex: 1; min-height: 0; overflow: auto; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
-.synth-dialog:focus, .synth-dialog:focus-visible { outline: none; }
-.synth-panel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-
-/* Every section of a panel is a module with its own edge: two oscillators side by
-   side read as two, and the knobs under a heading belong to that heading. A rule
-   drawn between stacked sections is what made one panel run into the next. */
-.synth-section {
-  display: flex; flex-direction: column; gap: 9px; min-width: 0;
-  padding: 11px 12px 12px; border: 1px solid var(--line);
-  border-radius: var(--radius); background: var(--inset);
-}
-.synth-section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0; flex-wrap: wrap; }
-.synth-section-head h3 {
-  margin: 0; font-family: var(--font-mono); font-size: 10px; font-weight: 400;
-  letter-spacing: .1em; text-transform: uppercase; color: #8290a4; white-space: nowrap;
-}
-.synth-figures {
-  min-width: 0; font-family: var(--font-mono); font-size: 10px; color: #93a0b3;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.synth-knobs { display: grid; grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)); gap: 8px 10px; justify-items: center; }
-.synth-knobs .knob { width: 100%; }
-.synth-knobs.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.synth-field { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-/* A select in a panel keeps the instrument's own type: it is a choice of model or
-   destination, not a form field, and it sits in the row it belongs to. */
-.synth-select {
-  min-width: 0; max-width: 100%; padding: 5px 22px 5px 8px; border-radius: var(--radius);
-  border: 1px solid var(--line); background: var(--inset); color: #cfdcee;
-  font-family: var(--font-mono); font-size: 11px; letter-spacing: .02em;
-}
-.synth-select:hover { border-color: rgb(var(--lit-rgb) / .35); }
-/* A select is a choice, not a form: it takes the width of its longest option, never
-   the width of the panel it sits in. */
-.synth-select { width: auto; flex: 0 1 auto; }
-.synth-section-head .synth-select { max-width: 62%; margin-left: auto; }
-/* One route a line: source, arrow, destination, amount. The list scrolls inside the
-   dialog rather than growing it past the window. */
-.synth-mod-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; max-height: 236px; overflow-y: auto; }
-.synth-mod-route {
-  display: grid; grid-template-columns: minmax(0, 1fr) 12px minmax(0, 1fr) 78px 26px;
-  align-items: center; gap: 6px; padding: 4px 6px; border-radius: var(--radius);
-  border: 1px solid var(--line); background: var(--inset);
-}
-.synth-mod-route .synth-select { width: 100%; }
-/* The curve belongs to the route, not to one of its two ends, so it takes its own
-   line under source → destination, and the remove button keeps the end of the first
-   line. Spanning every column pushed that button onto a third line of its own. */
-.synth-mod-route .synth-mod-curve { grid-column: 1 / 5; }
-.synth-mod-route > button { grid-column: 5; grid-row: 1; justify-self: end; }
-.synth-mod-arrow { color: #6d7889; font-size: 11px; }
-.synth-facts { display: grid; gap: 3px; margin: 8px 0 0; }
-.synth-facts > div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px; font-size: var(--fs-micro); }
-.synth-facts dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: .05em; text-transform: uppercase; color: #6d7889; }
-.synth-facts dd { margin: 0; color: #b9c6d8; }
-
-/* An envelope drawn by running its own recurrence: the attack is a line and the tail
-   is a curve, because that is what the engine plays. */
-.synth-envelope-graph {
-  width: 100%; height: 104px; border-radius: var(--radius);
-  border: 1px solid var(--line); background: var(--inset);
-}
-.synth-graph-grid { stroke: rgb(var(--rim-rgb) / .09); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.synth-graph-mark { stroke: rgb(var(--rim-rgb) / .2); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
-.synth-graph-line { fill: rgb(var(--lit-rgb) / .1); stroke: var(--accent); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
-
-/* The patch book: a list that scrolls under its own rail, and the one field that
-   turns the patch in hand into a named one. */
-.synth-book-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; }
-.synth-patches { flex: 1; min-height: 180px; margin: 0 -4px; }
-.synth-patches .scroll-view { display: grid; align-content: start; gap: 2px; padding: 0 4px; }
-.synth-book-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.synth-patch {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  padding: 7px 9px; border: 0; border-radius: 2px; background: transparent;
-  color: #c3cedd; font-size: var(--fs-sm); text-align: left;
-}
-.synth-patch em { font-style: normal; font-size: 9px; letter-spacing: .06em; color: #6f7c90; text-transform: uppercase; }
-.synth-patch:hover { background: rgba(255, 255, 255, .04); }
-.synth-patch.selected {
-  background: rgb(var(--accent-rgb) / .12); color: #eaf3ff;
-  box-shadow: inset 0 0 0 1px rgb(var(--accent-rgb) / .3);
-}
-.synth-save { display: flex; gap: 6px; flex: none; }
-.synth-name {
-  flex: 1; min-width: 0; padding: 6px 8px; border-radius: 3px; border: 1px solid var(--line);
-  background: var(--inset); color: #dde6f2; font: inherit; font-size: var(--fs-sm);
-}
-.synth-name:focus-visible { outline: 2px solid var(--accent-light); outline-offset: -1px; }
-
-/* The take: transport, capture, bounce, the MIDI port and the output level. */
-.synth-run-row { display: flex; align-items: center; gap: 8px; }
-.synth-run-row .page-button { flex: 1; justify-content: center; }
-.synth-bounced { font-family: var(--font-mono); color: #9dbfe4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.synth-levels { display: flex; align-items: center; gap: 8px; }
-.synth-peak { flex: 1; height: 6px; border-radius: 3px; background: var(--inset); border: 1px solid var(--line); overflow: hidden; }
-.synth-peak i { display: block; height: 100%; background: linear-gradient(90deg, rgb(var(--accent-rgb) / .55), var(--accent)); }
-.synth-levels .mono { font-size: 10px; color: #9aa8bb; min-width: 62px; text-align: right; }
-.synth-midi {
-  width: 100%; padding: 6px 8px; border-radius: 3px; border: 1px solid var(--line);
-  background: var(--inset); color: #dde6f2; font: inherit; font-size: var(--fs-sm);
-}
-/* Sixteen channels drawn as the strip they are: a master at each end, the member
-   channels between them. The zones are read at a glance, instead of counted out of
-   four number fields. */
-.mpe-map { display: grid; grid-template-columns: repeat(16, minmax(0, 1fr)); gap: 2px; }
-.mpe-map span {
-  display: grid; place-items: center; height: 19px; border-radius: 2px;
-  border: 1px solid var(--line-soft); background: rgba(255, 255, 255, .015);
-  font-family: var(--font-mono); font-size: 9px; color: #5d6a7c;
-}
-.mpe-map span.member {
-  border-color: rgb(var(--accent-rgb) / .34); background: rgb(var(--accent-rgb) / .16); color: #cfe3ff;
-}
-/* The master is the channel a zone is configured on, so it is an outline among the
-   filled members rather than a fifth shade of fill. */
-.mpe-map span.master {
-  border-color: rgb(var(--accent-2-rgb) / .8); background: rgb(var(--accent-2-rgb) / .06);
-  color: #f4e9ff; box-shadow: inset 0 0 0 1px rgb(var(--accent-2-rgb) / .35);
-}
-
-/* ---------- the preset shelf ---------- */
-/* A pack is one card: what it is called, what it is for, and its four patches with the
-   loaded one lit. The grid is the shelf, so the page reads at a glance without a
-   second panel hiding what the packs hold. */
-.presets-page .page-body-view > .scroll-view { gap: 10px; }
-.presets-toolbar { flex: none; gap: 10px; }
-.presets-find { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.presets-count { flex: none; font-size: 10px; letter-spacing: .04em; color: #8d9bb0; }
-.presets-families { display: flex; flex-wrap: wrap; gap: 6px; }
-.presets-family {
-  display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 2px;
-  border: 1px solid var(--line); background: transparent; color: #a9b6c8; font: inherit;
-  font-size: var(--fs-micro); letter-spacing: .02em; cursor: pointer;
-}
-.presets-family:hover:not(:disabled) { border-color: rgb(var(--lit-rgb) / .35); color: #e6eefb; }
-.presets-family.on { border-color: rgb(var(--accent-rgb) / .55); background: rgb(var(--accent-rgb) / .08); color: #eaf3ff; }
-.presets-family:disabled { opacity: .4; cursor: default; }
-.presets-family span { font-size: 9px; color: #7f8da3; }
-.presets-family.on span { color: var(--accent-light); }
-/* The coverage report: what the shelf actually holds on each axis, counted by the engine
-   from the packs it ships. A row is only ever full or short of its total, so a missing
-   cell of the grid reads as a number rather than as nothing. */
-.presets-coverage {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 9px;
-  border-top: 1px solid var(--line);
-}
-.presets-coverage-title { font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: #7f8da3; }
-.presets-coverage-rows { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.presets-coverage-row {
-  display: inline-flex; align-items: baseline; gap: 6px; padding: 3px 8px; border-radius: 2px;
-  border: 1px solid var(--line); background: var(--inset);
-}
-.presets-coverage-row span { font-size: 9px; color: #8d9bb0; }
-.presets-coverage-row em { font-style: normal; font-size: var(--fs-micro); color: #a9b6c8; }
-.presets-coverage-row.full span { color: var(--accent-light); }
-.presets-coverage-row.gap { border-color: rgb(255 140 120 / .35); }
-.presets-coverage-row.gap span { color: #ff9c8a; }
-.presets-coverage-grid { margin-left: auto; font-size: 9px; letter-spacing: .04em; color: #7f8da3; }
-.presets-empty { margin: 0; }
-.presets-grid { flex: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr)); gap: 10px; align-content: start; }
-.presets-card {
-  display: flex; flex-direction: column; gap: 10px; padding: 13px 13px 9px; border-radius: var(--radius);
-  border: 1px solid var(--line); background: var(--panel); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .03);
-}
-.presets-head { display: grid; gap: 4px; }
-.presets-family-tag { font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: rgb(var(--accent-rgb) / .9); }
-.presets-head h2 {
-  margin: 0; font-size: var(--fs-body); font-weight: 500; color: #e8eefa;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.presets-head p { margin: 0; font-size: var(--fs-micro); line-height: 1.45; color: #93a1b6; }
-.presets-patches { display: grid; gap: 2px; margin-top: auto; }
-.presets-patch {
-  display: grid; grid-template-columns: 6px minmax(0, 1fr) auto; align-items: center; gap: 8px;
-  width: 100%; padding: 6px; border-radius: 2px; border: 1px solid transparent;
-  background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
-}
-.presets-patch:hover { border-color: var(--line); background: var(--inset); }
-.presets-patch span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-sm); color: #cfd9e8; }
-.presets-patch em { font-style: normal; font-size: 8.5px; letter-spacing: .08em; text-transform: uppercase; color: #66748a; }
-.presets-lamp { width: 5px; height: 5px; border-radius: 50%; background: #253042; box-shadow: inset 0 0 0 1px rgb(var(--rim-rgb) / .18); }
-.presets-patch.loaded { border-color: rgb(var(--accent-rgb) / .35); background: rgb(var(--accent-rgb) / .07); }
-.presets-patch.loaded .presets-lamp { background: var(--accent-light); box-shadow: 0 0 6px -1px rgb(var(--lit-rgb) / .8); }
-.presets-patch.loaded span { color: #f0f6ff; }
-.presets-patch.loaded em { color: var(--accent-light); }
-
-/* ---------- the keyboard ---------- */
-/* The keyboard is the page's floor: it stays where the hands expect it. */
-.synth-keys { flex: none; gap: 6px; }
-.synth-keyboard-tools { display: flex; align-items: center; gap: 10px; flex: none; }
-.piano { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
-.piano-keys {
-  position: relative; display: flex; gap: 1px; height: 92px; padding: 0;
-  border: 1px solid var(--line); border-radius: var(--radius); background: #080c12; overflow: hidden;
-}
-.piano-key { font: inherit; border: 0; cursor: pointer; padding: 0; touch-action: none; transition: transform 90ms ease, background 90ms ease; }
-.piano-key.white {
-  position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column;
-  justify-content: flex-end; align-items: center; gap: 2px; padding-bottom: 5px;
-  border-radius: 0 0 2px 2px; background: linear-gradient(#f2f6fb, #c8d2e0); color: #4a5566;
-  font-size: 9px;
-}
-.piano-key.white:hover { background: linear-gradient(#ffffff, #dbe5f2); }
-.piano-key.black {
-  position: absolute; top: 0; height: 62%; z-index: 2;
-  /* The centring is its own property, not part of `transform`. A pressed key is
-     scaled through `transform`, and while the two shared that property the scale
-     replaced this shift and threw the key half a width sideways. */
-  translate: -50% 0;
-  border-radius: 0 0 2px 2px; display: flex; flex-direction: column; justify-content: flex-end;
-  align-items: center; padding-bottom: 4px; background: linear-gradient(#212b3a, #0a0e15);
-  color: #8b9ab0; font-size: 8px; box-shadow: 0 2px 4px rgba(0, 0, 0, .5);
-}
-.piano-key.black:hover { background: linear-gradient(#2b3a4e, #111823); }
-/* The press belongs to the note, not to the button the press started on. `:active`
-   sticks to that one key for the whole press, so a drag left it looking down while the
-   keys it travelled over were the ones sounding. The held class is what the sounding
-   notes already carry, and it moves with the cursor — so it is declared after `:active`
-   and covers hover too, or the key under the pointer would look merely hovered. */
-.piano-key:active:not(:disabled) { transform: none; }
-.piano-key.white.held { background: linear-gradient(#d7e9ff, #7fb3ea); color: #1d3a5c; transform: scale(.985); }
-.piano-key.black.held { background: linear-gradient(#3f6f9e, #1d344b); color: #cfe6ff; transform: scale(.97); }
-.piano-key:disabled { cursor: default; opacity: .55; }
-.piano-hint { font-family: var(--font-mono); line-height: 1; text-transform: uppercase; }
-.piano-name { font-family: var(--font-mono); font-size: 8px; opacity: .65; line-height: 1; }
-.piano-tools { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.piano-note { margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.piano-octave { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 3px; }
-.piano-octave button {
-  display: grid; place-items: center; width: 22px; height: 20px; border-radius: 2px;
-  border: 1px solid var(--line); background: var(--inset); color: #b6c3d4; font-size: 13px; line-height: 1;
-}
-.piano-octave button:hover { border-color: rgb(var(--lit-rgb) / .35); color: #eaf3ff; }
-.piano-octave span { min-width: 30px; text-align: center; font-size: 10px; color: #8d9bb0; }
-
-@media (max-width: 1080px) {
-  .synth-fx-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-@media (max-width: 900px) {
-  .synth-panel-grid { grid-template-columns: minmax(0, 1fr); }
-}
-@media (max-width: 760px) {
-  .synth-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .synth-fx-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .synth-book-grid { grid-template-columns: minmax(0, 1fr); }
-}
-
-/* ---------- one grid for the instrument's detail panels ---------- */
-/* Every knob group in a panel sits on the same four columns, so a row under another
-   row reads down the same lines even when one panel is half a dialog wide and the
-   next is all of it. The old auto-fit grid gave each section as many columns as its
-   own width allowed, which is why four knobs under two oscillators ran at one pitch
-   and four under the mix at another. */
-.synth-knobs { grid-template-columns: repeat(4, minmax(0, 1fr)); justify-items: center; max-width: 412px; }
-/* A whole row of four is the section's own width: the mix is the only section that
-   gets a full line, and four dials held to half of it left the rest of the card bare. */
-.synth-knobs.four { max-width: none; }
-/* The filter's five dials stay one row: five columns only where the panel is half a
-   dialog wide, which is exactly the filter's own section. */
-.synth-knobs.dense { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: none; }
-
-/* A labelled value: the small mono name above the field, the field full width. Used
-   by the MPE zones and the wavetable editor, which are settings rather than knobs. */
-.synth-entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
-.synth-entry { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.synth-entry > span {
-  min-width: 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em;
-  text-transform: uppercase; color: #7f8da3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.synth-entry input, .synth-entry select {
-  width: 100%; min-width: 0; padding: 5px 8px; border: 1px solid var(--line);
-  border-radius: var(--radius); background: var(--inset); color: #dbe6f2;
-  font-family: var(--font-mono); font-size: 11px;
-}
-.synth-entry input[type='number'] { text-align: right; font-variant-numeric: tabular-nums; }
-.synth-entry input:hover, .synth-entry select:hover { border-color: rgb(var(--lit-rgb) / .3); }
-.synth-entry input:focus-visible, .synth-entry select:focus-visible { outline: 1px solid var(--accent); outline-offset: 0; }
-.synth-entry.narrow { flex: none; width: 148px; }
-
-/* The wavetable editor: one toolbar, the drawn cycle, and three equal groups under
-   it. Fieldset is only here to disable the whole editor in one attribute while a
-   save is in flight, so it carries no frame of its own. */
-.synth-editor { display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; padding: 0; border: 0; }
-.synth-toolbar { display: flex; align-items: flex-end; gap: 8px; flex-wrap: wrap; }
-.synth-toolbar-gap { flex: 1 1 auto; }
-/* The editor has its own panel now, so the waveform gets the height of a drawing
-   surface rather than a strip between two rows of controls. */
-.synth-editor-graph { height: 232px; cursor: crosshair; }
-.synth-editor-graph .synth-graph-line { fill: none; stroke-width: 1.6; }
-/* The drawn cycle has a body: the area between the curve and the zero line, so the
-   shape reads as a wave and not as a line graph of one. */
-.synth-graph-area { fill: rgb(var(--accent-rgb) / .13); stroke: none; }
-
-/* The partials the waveform is made of: one bar each, so a harmonic edit is seen in
-   the spectrum it changes rather than only in the number beside it. */
-.synth-spectrum { display: flex; flex-direction: column; gap: 4px; }
-.synth-spectrum-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.synth-bars {
-  display: flex; align-items: flex-end; gap: 1px; height: 54px; padding: 4px 5px;
-  border-radius: var(--radius); border: 1px solid var(--line);
-  background:
-    linear-gradient(to top, transparent 49%, rgb(var(--rim-rgb) / .12) 49%, rgb(var(--rim-rgb) / .12) calc(49% + 1px), transparent calc(49% + 1px)),
-    rgba(2, 5, 9, .5);
-  cursor: pointer; overflow: hidden;
-}
-.synth-bars i { flex: 1 1 0; min-width: 0; border-radius: 1px 1px 0 0; background: rgb(var(--accent-rgb) / .34); }
-.synth-bars i.on { background: var(--accent); box-shadow: 0 0 6px rgb(var(--accent-rgb) / .55); }
-.synth-bars:hover i { background: rgb(var(--accent-rgb) / .46); }
-.synth-bars:hover i.on { background: var(--accent); }
-
-/* The three wells share one height, whatever their number of fields: a row of cards
-   with three different bottom edges is what made the editor look unfinished. */
-.synth-edit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: stretch; }
-/* The three groups sit inside the editor's card, so they are wells rather than cards:
-   a lighter frame and a darker floor, not another edge of the same weight. */
-.synth-group {
-  display: flex; flex-direction: column; gap: 7px; min-width: 0;
-  padding: 9px 10px 10px; border: 1px solid var(--line-soft);
-  border-radius: var(--radius); background: rgba(2, 5, 9, .42);
-}
-.synth-group h4 {
-  margin: 0 0 1px; font-family: var(--font-mono); font-size: 10px; font-weight: 400;
-  letter-spacing: .1em; text-transform: uppercase; color: #8290a4;
-}
-.synth-group .page-button { width: 100%; justify-content: center; }
-/* A field in a well is one line: the name left, the value right, so three groups of
-   two or three fields are the same height and read down one line each. */
-.synth-entry.row { flex-direction: row; align-items: center; justify-content: space-between; gap: 10px; }
-.synth-entry.row > span { flex: 1 1 auto; }
-.synth-entry.row input, .synth-entry.row select { width: 94px; flex: none; }
-
 /* The additional effects are one card each on the rack's own width: name and switch
    on the card's line, four dials under it. Twelve cards read as a bank instead of
    twelve full-width strips that leave the right half of the page empty. */
@@ -2185,17 +1682,8 @@ select:disabled { opacity: .55; }
 /* A card's dials are spread over the card, whatever their number: two dials sat in
    the first two of four columns and left the rest of the card hollow. */
 .fx-knobs { display: flex; align-items: flex-start; justify-content: space-around; gap: 6px; }
-.fx-knobs .knob { flex: 0 0 auto; min-width: 0; }
-
-@media (max-width: 980px) {
-  .synth-edit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fx-knobs .knob { flex: 0 0 auto; min-width: 0; }@media (max-width: 980px){
   .fx-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-}
-@media (max-width: 700px) {
-  .synth-entries { grid-template-columns: minmax(0, 1fr); }
-  .synth-edit-grid { grid-template-columns: minmax(0, 1fr); }
+}@media (max-width: 700px){
   .fx-grid { grid-template-columns: minmax(0, 1fr); }
-  .synth-entry.narrow { width: 100%; }
-  .synth-toolbar-gap { display: none; }
-  .synth-toolbar .page-button { flex: 1 1 auto; }
 }

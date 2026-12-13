@@ -1,6 +1,6 @@
 [package]
 name = "audiorium"
-version = "3.0.0"
+version = "3.1.1"
 description = "A local-first audio observatory"
 authors = ["AUDIORIUM contributors"]
 edition = "2021"
@@ -18,7 +18,6 @@ symphonia = { version = "0.5.4", default-features = false, features = ["mp3", "f
 tauri = { version = "2", features = ["tray-icon"] }
 
 [target."cfg(windows)".dependencies]
-midir = "0.11"
 wasapi = "=0.26.0"
 windows = { version = "0.62", features = [
   "Win32_Foundation",
